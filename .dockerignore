@@ -1,0 +1,8 @@
+node_modules
+dist
+run
+logs
+.github
+.husky
+.keystone
+.prisma

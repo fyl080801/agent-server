@@ -1,0 +1,10 @@
+node_modules
+.keystone/
+.prisma/
+keystone.db
+keystone.db-journal
+*.log
+.env
+.deploy
+dist
+.joycode
